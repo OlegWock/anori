@@ -10,13 +10,16 @@
 
 * Translation files for those languages are located in `src/translations`.
 
-* `src/translations/metadata.ts` holds the list of available translations (codes, pretty names, text direction, resources). `src/translations/utils.ts` holds the i18next setup and the `translate` helper.
+* `src/translations/metadata.ts` holds the list of available translations (codes, pretty names, text direction). `src/translations/loaders.ts` lazy-loads each non-English translation and its moment locale as a separate chunk. `src/translations/utils.ts` holds the i18next setup and the `translate` helper.
 
 * `en` is the only source of truth and the only language that is never auto-translated. `uk` is also hand-verified and trusted, and serves as a secondary reference when translating the other languages. It can still be translated like any other target language, but the user reviews every `uk` change.
 
 * Other languages are translated with the **`/translate` Claude Code skill** (`.claude/skills/translate/`): one subagent per language, each working from the whole language file so terminology stays consistent, with `translations-manager.ts` doing the bookkeeping. The results are committed to source control and freely hand-editable. `/translate` fills missing and stale keys; `/translate <lang> --full` retranslates a whole language.
 
-* When adding a new language: create an empty `src/translations/<lang>.json` (`{ "translation": {} }`); register it in `src/translations/metadata.ts` (translation import, `moment/locale/<lang>` import, `availableTranslations`, `availableTranslationsPrettyNames`, `resources`, `languageDirections`); add it to `MomentLocalesPlugin.localesToKeep` in `rspack.config.ts`; and add it to `FINISHED_TRANSLATIONS` and `LANGUAGE_ENGLISH_NAMES` in `translations-manager.ts`. Add an entry for it to `src/translations/language-notes.json` (form of address, button verb form, glossary of core terms). Then the user runs `/translate <lang>` to fill it.
+* When adding a new language: create an empty `src/translations/<lang>.json` (`{ "translation": {} }`); register it in `src/translations/metadata.ts` (`availableTranslations`, `availableTranslationsPrettyNames`, `languageDirections`); add its loaders to `src/translations/loaders.ts` (`translationLoaders` for the JSON file, `momentLocaleLoaders` for `moment/locale/<lang>`); and add it to `FINISHED_TRANSLATIONS` and `LANGUAGE_ENGLISH_NAMES` in `translations-manager.ts`. Add an entry for it to `src/translations/language-notes.json` (form of address, button verb form, glossary of core terms). Then the user runs `/translate <lang>` to fill it, followed by `pnpm translations:locales` to generate its `src/_locales` entry.
+    * RTL languages only need `"rtl"` in `languageDirections`; components read the direction from there.
+    * If the moment locale formats differently from the app (e.g. Arabic-Indic digits for `ar`), patch it in `initTranslation` in `src/translations/utils.ts`.
+    * If Open-Meteo's geocoding uses a different code for the language (e.g. `tl` for `fil`), add it to `GEOCODING_LANGUAGE_OVERRIDES` in `src/plugins/weather/api.ts`.
 
 * Authoring `en` strings: keep quotation marks straight (`'` and `"`) — the translator is steered to avoid typographic/curly quotes. To reference another UI label inside a string (a button, tab, or folder name), use i18next nesting `$t(key)` in the `en` source (e.g. `click '$t(next)'`) instead of hardcoding the label, so it resolves to each language's own translation. `$t(...)` is treated as a placeholder and preserved verbatim during machine translation.
 

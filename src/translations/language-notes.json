@@ -562,5 +562,53 @@
             "onboarding": "'التقديم'",
             "Home folder": "'الصفحة الرئيسية'"
         }
+    },
+    "he": {
+        "rules": [
+            "Use modern standard Hebrew, written without niqqud (vowel points).",
+            "Hebrew imperatives and second-person forms are gendered. Avoid addressing the user with them: use impersonal constructions ('יש ללחוץ', 'אפשר להוסיף', 'ניתן לשנות') or the infinitive in prose; fall back to the masculine form only when unavoidable. Never use slash forms ('לחץ/י').",
+            "Buttons, menu items, settings labels and shortcut descriptions are action nouns ('שמירה', 'ביטול', 'עריכת התיקייה'), not imperatives.",
+            "Use Western digits (0-9).",
+            "Keep brand names (Anori, Anori Plus, GitHub) in Latin script; never transliterate them into Hebrew.",
+            "Write geresh and gershayim (e.g. in 'ווידג'ט' or abbreviations) with the straight quotes ' and \".",
+            "Quote UI labels inside sentences with straight double quotes (\\\"...\\\" in JSON), not single quotes, which clash with the geresh in words like ווידג'ט.",
+            "The developer's 'I' must not reveal a gender: use first-person past/future forms ('אבקש', 'אוכל') or constructions like 'עוזרים לי' instead of first-person present-tense verbs ('אני מבקש').",
+            "Join a Hebrew prefix letter to Latin text, digits or a placeholder with a hyphen: 'ב-Anori', 'ב-{{datetime}}'."
+        ],
+        "glossary": {
+            "widget": "'ווידג'ט'",
+            "folder": "'תיקייה'",
+            "tab": "'כרטיסייה'",
+            "new tab": "'כרטיסייה חדשה'",
+            "bookmark": "'סימנייה'",
+            "browser extension": "'תוסף'",
+            "plugin": "'פלאגין' (never 'תוסף', which is a browser extension)",
+            "settings": "'הגדרות'",
+            "keyboard shortcut": "'קיצור מקשים'",
+            "permission": "'הרשאה'",
+            "icon": "'סמל' (custom icons = 'סמלים מותאמים אישית'; not 'אייקון')",
+            "theme": "'ערכת נושא'",
+            "color scheme": "'ערכת צבעים' (options: 'לפי המערכת' / 'בהירה' / 'כהה')",
+            "to stash a tab": "'העברה למאגר' (Tab stash = 'מאגר כרטיסיות'; never 'שמירה', which is Save; a GitHub repo is 'פרויקט', not 'מאגר')",
+            "RSS preset": "'ערכה מוכנה'",
+            "the onboarding's ready-made setup": "'תצורה' (also backup/sync configuration; a widget's configuration = 'הגדרות הווידג'ט', configure widget = 'הגדרת ווידג'ט')",
+            "onboarding": "'הדרכה'",
+            "feed": "'פיד' (RSS feed = 'פיד RSS')",
+            "post": "'פוסט'",
+            "sync": "'סנכרון'",
+            "profile": "'פרופיל'",
+            "device": "'מכשיר'",
+            "edit mode": "'מצב עריכה'",
+            "compact mode": "'מצב קומפקטי'",
+            "sidebar": "'סרגל הצד'",
+            "feature": "'תכונה'",
+            "analytics": "'נתוני שימוש'",
+            "note (Notes plugin)": "'פתק' (Notes = 'פתקים')",
+            "log in / log out": "'כניסה' / 'יציאה' (connect / disconnect = 'חיבור' / 'ניתוק')",
+            "add": "'הוספה'",
+            "remove": "'הסרה'",
+            "delete": "'מחיקה'",
+            "browser console": "'מסוף'"
+        }
     }
 }

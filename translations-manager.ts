@@ -42,6 +42,7 @@ const FINISHED_TRANSLATIONS = [
   "id",
   "fil",
   "hi",
+  "he",
 ];
 
 // English names of the languages, used in the `pending` output and plural-form notes.
@@ -65,6 +66,7 @@ const LANGUAGE_ENGLISH_NAMES: Record<string, string> = {
   id: "Indonesian",
   fil: "Filipino",
   hi: "Hindi",
+  he: "Hebrew",
 };
 
 const TYPOGRAPHY_FIXES: Record<string, (value: string) => string> = {

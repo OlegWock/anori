@@ -27,6 +27,7 @@ export const translationLoaders = {
   id: () => import("./id.json"),
   fil: () => import("./fil.json"),
   hi: () => import("./hi.json"),
+  he: () => import("./he.json"),
 } satisfies Record<NonEnglish, () => Promise<unknown>>;
 
 export const momentLocaleLoaders = {
@@ -49,4 +50,5 @@ export const momentLocaleLoaders = {
   id: () => import("moment/locale/id"),
   fil: () => import("moment/locale/fil"),
   hi: () => import("moment/locale/hi"),
+  he: () => import("moment/locale/he"),
 } satisfies Record<NonEnglish, () => Promise<unknown>>;
