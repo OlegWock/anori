@@ -20,6 +20,7 @@ export const availableTranslations = [
   "fil",
   "hi",
   "he",
+  "hr",
 ] as const;
 
 export type Language = (typeof availableTranslations)[number];
@@ -46,6 +47,7 @@ export const availableTranslationsPrettyNames = {
   fil: "Filipino",
   hi: "हिन्दी",
   he: "עברית",
+  hr: "Hrvatski",
 } satisfies Record<Language, string>;
 
 export const languageDirections = {
@@ -70,4 +72,5 @@ export const languageDirections = {
   fil: "ltr",
   hi: "ltr",
   he: "rtl",
+  hr: "ltr",
 } satisfies Record<Language, "rtl" | "ltr">;
