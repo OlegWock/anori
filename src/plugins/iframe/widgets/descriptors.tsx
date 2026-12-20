@@ -59,7 +59,7 @@ export const widgetDescriptor = defineWidget({
       height: 2,
     },
     resizable: {
-      min: { width: 2, height: 2 },
+      min: { width: 1, height: 1 },
     },
   },
 });
