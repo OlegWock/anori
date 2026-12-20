@@ -499,7 +499,9 @@
                 "focusBody": "Tập trung giữ một dòng chữ trên tab mới của bạn, để điều quan trọng không bị vùi lấp dưới mọi thứ khác. Hãy dùng nó cho việc cần làm trong ngày, mục tiêu của tuần hoặc một điều bạn biết ơn. Nó có thể được đặt lại mỗi ngày, mỗi tuần, mỗi tháng, hoặc giữ nguyên cho đến khi bạn thay đổi.",
                 "counterTitle": "Đếm từng ngày",
                 "counterBody": "Nếu điều bạn tập trung có hạn chót, nhìn thấy số ngày vơi dần sẽ rất có ích. Đếm ngày sinh ra là để làm việc đó. Nó cũng đếm theo chiều ngược lại: bỏ thuốc lá được hai tuần rồi? Hãy đặt con số đó lên tab mới và nhìn nó lớn dần lên từng ngày.",
-                "minorLocalizedNumbers": "Phần trăm sử dụng CPU và bộ nhớ cùng tốc độ gió giờ đây hiển thị theo định dạng số của ngôn ngữ bạn dùng, ví dụ '12,3 %' trong tiếng Đức hoặc '%12,3' trong tiếng Thổ Nhĩ Kỳ."
+                "minorLocalizedNumbers": "Phần trăm sử dụng CPU và bộ nhớ cùng tốc độ gió giờ đây hiển thị theo định dạng số của ngôn ngữ bạn dùng, ví dụ '12,3 %' trong tiếng Đức hoặc '%12,3' trong tiếng Thổ Nhĩ Kỳ.",
+                "minorHebrewCroatian": "Anori giờ đã có tiếng Do Thái và tiếng Croatia.",
+                "minorEmbedMinSize": "Giờ đây có thể thu nhỏ widget 'Nhúng trang web' xuống kích thước nhỏ nhất."
             }
         },
         "motivation-plugin": {

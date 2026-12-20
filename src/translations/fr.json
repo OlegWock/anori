@@ -503,7 +503,9 @@
                 "focusBody": "Focus affiche une ligne de texte sur votre nouvel onglet, pour que l'essentiel ne se perde pas sous tout le reste. Utilisez-le pour votre tâche du jour, un objectif de la semaine, ou quelque chose qui vous inspire de la gratitude. Il peut se réinitialiser chaque jour, chaque semaine ou chaque mois, ou rester jusqu'à ce que vous le changiez.",
                 "counterTitle": "Compter les jours",
                 "counterBody": "Si votre Focus s'accompagne d'une échéance, il est utile de voir les jours s'écouler. C'est à ça que sert le Compteur de jours. Il compte aussi dans l'autre sens : vous avez arrêté de fumer il y a deux semaines ? Affichez ce nombre sur votre nouvel onglet et regardez-le grandir jour après jour.",
-                "minorLocalizedNumbers": "Les pourcentages d'utilisation du processeur et de la mémoire ainsi que la vitesse du vent suivent désormais le format numérique de votre langue, comme '12,3 %' en allemand ou '%12,3' en turc."
+                "minorLocalizedNumbers": "Les pourcentages d'utilisation du processeur et de la mémoire ainsi que la vitesse du vent suivent désormais le format numérique de votre langue, comme '12,3 %' en allemand ou '%12,3' en turc.",
+                "minorHebrewCroatian": "Anori est désormais disponible en hébreu et en croate.",
+                "minorEmbedMinSize": "Les widgets 'Page web intégrée' peuvent désormais être réduits à la plus petite taille."
             }
         },
         "motivation-plugin": {

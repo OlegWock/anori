@@ -503,7 +503,9 @@
                 "focusBody": "Focus tiene una riga di testo sulla tua nuova scheda, così la cosa importante non finisce sepolta sotto tutto il resto. Usalo per l'attività del giorno, un obiettivo della settimana o qualcosa per cui provi gratitudine. Può ricominciare da capo ogni giorno, settimana o mese, oppure restare finché non lo cambi.",
                 "counterTitle": "Conta i giorni",
                 "counterBody": "Se il tuo focus ha una scadenza, vedere i giorni che passano aiuta. È a questo che serve il contatore dei giorni. E funziona anche al contrario: hai smesso di fumare due settimane fa? Metti quel numero sulla tua nuova scheda e guardalo crescere giorno dopo giorno.",
-                "minorLocalizedNumbers": "Le percentuali di utilizzo di CPU e memoria e la velocità del vento ora seguono il formato numerico della tua lingua, come '12,3 %' in tedesco o '%12,3' in turco."
+                "minorLocalizedNumbers": "Le percentuali di utilizzo di CPU e memoria e la velocità del vento ora seguono il formato numerico della tua lingua, come '12,3 %' in tedesco o '%12,3' in turco.",
+                "minorHebrewCroatian": "Anori è ora disponibile in ebraico e croato.",
+                "minorEmbedMinSize": "I widget 'Pagina web incorporata' ora possono essere ridotti fino alla dimensione più piccola."
             }
         },
         "motivation-plugin": {

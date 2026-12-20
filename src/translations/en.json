@@ -501,7 +501,9 @@
                 "focusBody": "Focus keeps one line of text on your new tab, so the important thing doesn't get buried under everything else. Use it for your task of the day, a goal for the week, or one thing you're grateful for. It can start fresh every day, week or month, or stay until you change it.",
                 "counterTitle": "Count the days",
                 "counterBody": "If your focus comes with a deadline, it helps to see the days run out. That's what day counter is for. It counts the other way too: stopped smoking two weeks ago? Put that number on your new tab and watch it grow day after day.",
-                "minorLocalizedNumbers": "CPU and memory usage percentages and wind speed now follow the number format of your language, like '12,3 %' in German or '%12,3' in Turkish."
+                "minorLocalizedNumbers": "CPU and memory usage percentages and wind speed now follow the number format of your language, like '12,3 %' in German or '%12,3' in Turkish.",
+                "minorHebrewCroatian": "Anori is now available in Hebrew and Croatian.",
+                "minorEmbedMinSize": "Embedded webpage widgets can now be shrunk down to the smallest size."
             }
         },
         "motivation-plugin": {

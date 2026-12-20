@@ -473,7 +473,9 @@
         "motivation-plugin.hoursLeft_two": "b0dc10f65a43",
         "motivation-plugin.hoursLeft_few": "f259b54bb4a0",
         "motivation-plugin.hoursLeft_many": "f259b54bb4a0",
-        "motivation-plugin.hoursLeft_other": "f259b54bb4a0"
+        "motivation-plugin.hoursLeft_other": "f259b54bb4a0",
+        "releaseNotes.v2_3_0.minorHebrewCroatian": "db314434f719",
+        "releaseNotes.v2_3_0.minorEmbedMinSize": "c9d563c86ae9"
     },
     "de": {
         "appName": "55adda81af29",
@@ -925,7 +927,9 @@
         "motivation-plugin.daysSince_one": "10f1f1ccd6c8",
         "motivation-plugin.daysSince_other": "40a163e8ec60",
         "motivation-plugin.hoursLeft_one": "b0dc10f65a43",
-        "motivation-plugin.hoursLeft_other": "f259b54bb4a0"
+        "motivation-plugin.hoursLeft_other": "f259b54bb4a0",
+        "releaseNotes.v2_3_0.minorHebrewCroatian": "db314434f719",
+        "releaseNotes.v2_3_0.minorEmbedMinSize": "c9d563c86ae9"
     },
     "es": {
         "appName": "55adda81af29",
@@ -1383,7 +1387,9 @@
         "motivation-plugin.daysSince_other": "40a163e8ec60",
         "motivation-plugin.hoursLeft_one": "b0dc10f65a43",
         "motivation-plugin.hoursLeft_many": "f259b54bb4a0",
-        "motivation-plugin.hoursLeft_other": "f259b54bb4a0"
+        "motivation-plugin.hoursLeft_other": "f259b54bb4a0",
+        "releaseNotes.v2_3_0.minorHebrewCroatian": "db314434f719",
+        "releaseNotes.v2_3_0.minorEmbedMinSize": "c9d563c86ae9"
     },
     "fr": {
         "appName": "55adda81af29",
@@ -1841,7 +1847,9 @@
         "motivation-plugin.daysSince_other": "40a163e8ec60",
         "motivation-plugin.hoursLeft_one": "b0dc10f65a43",
         "motivation-plugin.hoursLeft_many": "f259b54bb4a0",
-        "motivation-plugin.hoursLeft_other": "f259b54bb4a0"
+        "motivation-plugin.hoursLeft_other": "f259b54bb4a0",
+        "releaseNotes.v2_3_0.minorHebrewCroatian": "db314434f719",
+        "releaseNotes.v2_3_0.minorEmbedMinSize": "c9d563c86ae9"
     },
     "it": {
         "appName": "55adda81af29",
@@ -2299,7 +2307,9 @@
         "motivation-plugin.daysSince_other": "40a163e8ec60",
         "motivation-plugin.hoursLeft_one": "b0dc10f65a43",
         "motivation-plugin.hoursLeft_many": "f259b54bb4a0",
-        "motivation-plugin.hoursLeft_other": "f259b54bb4a0"
+        "motivation-plugin.hoursLeft_other": "f259b54bb4a0",
+        "releaseNotes.v2_3_0.minorHebrewCroatian": "db314434f719",
+        "releaseNotes.v2_3_0.minorEmbedMinSize": "c9d563c86ae9"
     },
     "ja": {
         "appName": "55adda81af29",
@@ -2745,7 +2755,9 @@
         "motivation-plugin.name": "89b1f4c3df98",
         "motivation-plugin.daysLeft_other": "593cbe7299f7",
         "motivation-plugin.daysSince_other": "40a163e8ec60",
-        "motivation-plugin.hoursLeft_other": "f259b54bb4a0"
+        "motivation-plugin.hoursLeft_other": "f259b54bb4a0",
+        "releaseNotes.v2_3_0.minorHebrewCroatian": "db314434f719",
+        "releaseNotes.v2_3_0.minorEmbedMinSize": "c9d563c86ae9"
     },
     "pt-br": {
         "appName": "55adda81af29",
@@ -3203,7 +3215,9 @@
         "motivation-plugin.daysSince_other": "40a163e8ec60",
         "motivation-plugin.hoursLeft_one": "b0dc10f65a43",
         "motivation-plugin.hoursLeft_many": "f259b54bb4a0",
-        "motivation-plugin.hoursLeft_other": "f259b54bb4a0"
+        "motivation-plugin.hoursLeft_other": "f259b54bb4a0",
+        "releaseNotes.v2_3_0.minorHebrewCroatian": "db314434f719",
+        "releaseNotes.v2_3_0.minorEmbedMinSize": "c9d563c86ae9"
     },
     "ru": {
         "appName": "55adda81af29",
@@ -3667,7 +3681,9 @@
         "motivation-plugin.hoursLeft_one": "b0dc10f65a43",
         "motivation-plugin.hoursLeft_few": "f259b54bb4a0",
         "motivation-plugin.hoursLeft_many": "f259b54bb4a0",
-        "motivation-plugin.hoursLeft_other": "f259b54bb4a0"
+        "motivation-plugin.hoursLeft_other": "f259b54bb4a0",
+        "releaseNotes.v2_3_0.minorHebrewCroatian": "db314434f719",
+        "releaseNotes.v2_3_0.minorEmbedMinSize": "c9d563c86ae9"
     },
     "th": {
         "appName": "55adda81af29",
@@ -4113,7 +4129,9 @@
         "motivation-plugin.name": "89b1f4c3df98",
         "motivation-plugin.daysLeft_other": "593cbe7299f7",
         "motivation-plugin.daysSince_other": "40a163e8ec60",
-        "motivation-plugin.hoursLeft_other": "f259b54bb4a0"
+        "motivation-plugin.hoursLeft_other": "f259b54bb4a0",
+        "releaseNotes.v2_3_0.minorHebrewCroatian": "db314434f719",
+        "releaseNotes.v2_3_0.minorEmbedMinSize": "c9d563c86ae9"
     },
     "tr": {
         "appName": "55adda81af29",
@@ -4565,7 +4583,9 @@
         "motivation-plugin.daysSince_one": "10f1f1ccd6c8",
         "motivation-plugin.daysSince_other": "40a163e8ec60",
         "motivation-plugin.hoursLeft_one": "b0dc10f65a43",
-        "motivation-plugin.hoursLeft_other": "f259b54bb4a0"
+        "motivation-plugin.hoursLeft_other": "f259b54bb4a0",
+        "releaseNotes.v2_3_0.minorHebrewCroatian": "db314434f719",
+        "releaseNotes.v2_3_0.minorEmbedMinSize": "c9d563c86ae9"
     },
     "uk": {
         "appName": "55adda81af29",
@@ -5029,7 +5049,9 @@
         "motivation-plugin.hoursLeft_one": "b0dc10f65a43",
         "motivation-plugin.hoursLeft_few": "f259b54bb4a0",
         "motivation-plugin.hoursLeft_many": "f259b54bb4a0",
-        "motivation-plugin.hoursLeft_other": "f259b54bb4a0"
+        "motivation-plugin.hoursLeft_other": "f259b54bb4a0",
+        "releaseNotes.v2_3_0.minorHebrewCroatian": "db314434f719",
+        "releaseNotes.v2_3_0.minorEmbedMinSize": "c9d563c86ae9"
     },
     "vi": {
         "appName": "55adda81af29",
@@ -5475,7 +5497,9 @@
         "motivation-plugin.name": "89b1f4c3df98",
         "motivation-plugin.daysLeft_other": "593cbe7299f7",
         "motivation-plugin.daysSince_other": "40a163e8ec60",
-        "motivation-plugin.hoursLeft_other": "f259b54bb4a0"
+        "motivation-plugin.hoursLeft_other": "f259b54bb4a0",
+        "releaseNotes.v2_3_0.minorHebrewCroatian": "db314434f719",
+        "releaseNotes.v2_3_0.minorEmbedMinSize": "c9d563c86ae9"
     },
     "zh-cn": {
         "appName": "55adda81af29",
@@ -5921,7 +5945,9 @@
         "motivation-plugin.name": "89b1f4c3df98",
         "motivation-plugin.daysLeft_other": "593cbe7299f7",
         "motivation-plugin.daysSince_other": "40a163e8ec60",
-        "motivation-plugin.hoursLeft_other": "f259b54bb4a0"
+        "motivation-plugin.hoursLeft_other": "f259b54bb4a0",
+        "releaseNotes.v2_3_0.minorHebrewCroatian": "db314434f719",
+        "releaseNotes.v2_3_0.minorEmbedMinSize": "c9d563c86ae9"
     },
     "cs": {
         "appName": "55adda81af29",
@@ -6385,7 +6411,9 @@
         "motivation-plugin.hoursLeft_one": "b0dc10f65a43",
         "motivation-plugin.hoursLeft_few": "f259b54bb4a0",
         "motivation-plugin.hoursLeft_many": "f259b54bb4a0",
-        "motivation-plugin.hoursLeft_other": "f259b54bb4a0"
+        "motivation-plugin.hoursLeft_other": "f259b54bb4a0",
+        "releaseNotes.v2_3_0.minorHebrewCroatian": "db314434f719",
+        "releaseNotes.v2_3_0.minorEmbedMinSize": "c9d563c86ae9"
     },
     "fil": {
         "appName": "55adda81af29",
@@ -6837,7 +6865,9 @@
         "motivation-plugin.daysSince_one": "10f1f1ccd6c8",
         "motivation-plugin.daysSince_other": "40a163e8ec60",
         "motivation-plugin.hoursLeft_one": "b0dc10f65a43",
-        "motivation-plugin.hoursLeft_other": "f259b54bb4a0"
+        "motivation-plugin.hoursLeft_other": "f259b54bb4a0",
+        "releaseNotes.v2_3_0.minorHebrewCroatian": "db314434f719",
+        "releaseNotes.v2_3_0.minorEmbedMinSize": "c9d563c86ae9"
     },
     "hi": {
         "appName": "55adda81af29",
@@ -7289,7 +7319,9 @@
         "motivation-plugin.daysSince_one": "10f1f1ccd6c8",
         "motivation-plugin.daysSince_other": "40a163e8ec60",
         "motivation-plugin.hoursLeft_one": "b0dc10f65a43",
-        "motivation-plugin.hoursLeft_other": "f259b54bb4a0"
+        "motivation-plugin.hoursLeft_other": "f259b54bb4a0",
+        "releaseNotes.v2_3_0.minorHebrewCroatian": "db314434f719",
+        "releaseNotes.v2_3_0.minorEmbedMinSize": "c9d563c86ae9"
     },
     "id": {
         "appName": "55adda81af29",
@@ -7735,7 +7767,9 @@
         "releaseNotes.v2_3_0.lifeBody": "a94a55532105",
         "motivation-plugin.daysLeft_other": "593cbe7299f7",
         "motivation-plugin.daysSince_other": "40a163e8ec60",
-        "motivation-plugin.hoursLeft_other": "f259b54bb4a0"
+        "motivation-plugin.hoursLeft_other": "f259b54bb4a0",
+        "releaseNotes.v2_3_0.minorHebrewCroatian": "db314434f719",
+        "releaseNotes.v2_3_0.minorEmbedMinSize": "c9d563c86ae9"
     },
     "pl": {
         "appName": "55adda81af29",
@@ -8199,7 +8233,9 @@
         "motivation-plugin.hoursLeft_one": "b0dc10f65a43",
         "motivation-plugin.hoursLeft_few": "f259b54bb4a0",
         "motivation-plugin.hoursLeft_many": "f259b54bb4a0",
-        "motivation-plugin.hoursLeft_other": "f259b54bb4a0"
+        "motivation-plugin.hoursLeft_other": "f259b54bb4a0",
+        "releaseNotes.v2_3_0.minorHebrewCroatian": "db314434f719",
+        "releaseNotes.v2_3_0.minorEmbedMinSize": "c9d563c86ae9"
     },
     "sk": {
         "appName": "55adda81af29",
@@ -8663,7 +8699,9 @@
         "motivation-plugin.hoursLeft_one": "b0dc10f65a43",
         "motivation-plugin.hoursLeft_few": "f259b54bb4a0",
         "motivation-plugin.hoursLeft_many": "f259b54bb4a0",
-        "motivation-plugin.hoursLeft_other": "f259b54bb4a0"
+        "motivation-plugin.hoursLeft_other": "f259b54bb4a0",
+        "releaseNotes.v2_3_0.minorHebrewCroatian": "db314434f719",
+        "releaseNotes.v2_3_0.minorEmbedMinSize": "c9d563c86ae9"
     },
     "he": {
         "appName": "55adda81af29",
@@ -9119,7 +9157,9 @@
         "motivation-plugin.hoursLeft_other": "f259b54bb4a0",
         "motivation-plugin.mockFocusText": "daca44c7207c",
         "motivation-plugin.mockCounterTitle": "92930e0fb3a8",
-        "motivation-plugin.defaultPrompt": "ac2a3d833bfc"
+        "motivation-plugin.defaultPrompt": "ac2a3d833bfc",
+        "releaseNotes.v2_3_0.minorHebrewCroatian": "db314434f719",
+        "releaseNotes.v2_3_0.minorEmbedMinSize": "c9d563c86ae9"
     },
     "hr": {
         "appName": "55adda81af29",
@@ -9575,6 +9615,8 @@
         "motivation-plugin.hoursLeft_other": "f259b54bb4a0",
         "motivation-plugin.mockFocusText": "daca44c7207c",
         "motivation-plugin.mockCounterTitle": "92930e0fb3a8",
-        "motivation-plugin.defaultPrompt": "ac2a3d833bfc"
+        "motivation-plugin.defaultPrompt": "ac2a3d833bfc",
+        "releaseNotes.v2_3_0.minorHebrewCroatian": "db314434f719",
+        "releaseNotes.v2_3_0.minorEmbedMinSize": "c9d563c86ae9"
     }
 }

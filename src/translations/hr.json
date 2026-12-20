@@ -503,7 +503,9 @@
                 "focusBody": "Fokus drži jedan redak teksta na vašoj novoj kartici, da važna stvar ne nestane pod svim ostalim. Koristite ga za zadatak dana, cilj za tjedan ili jednu stvar za koju osjećate zahvalnost. Može krenuti ispočetka svakog dana, tjedna ili mjeseca, ili ostati dok ga ne promijenite.",
                 "counterTitle": "Brojite dane",
                 "counterBody": "Ako vaš fokus ima rok, pomaže vidjeti kako dani istječu. Upravo tome služi Brojač dana. Broji i u drugom smjeru: ne pušite već dva tjedna? Stavite taj broj na novu karticu i gledajte kako raste iz dana u dan.",
-                "minorLocalizedNumbers": "Postoci opterećenja procesora i memorije te brzina vjetra sada prate format brojeva vašeg jezika, poput '12,3 %' na njemačkom ili '%12,3' na turskom."
+                "minorLocalizedNumbers": "Postoci opterećenja procesora i memorije te brzina vjetra sada prate format brojeva vašeg jezika, poput '12,3 %' na njemačkom ili '%12,3' na turskom.",
+                "minorHebrewCroatian": "Anori je sada dostupan na hebrejskom i hrvatskom.",
+                "minorEmbedMinSize": "Widgeti 'Ugrađena web-stranica' sada se mogu smanjiti na najmanju veličinu."
             }
         },
         "motivation-plugin": {

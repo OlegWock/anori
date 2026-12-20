@@ -501,7 +501,9 @@
                 "focusBody": "Odak, yeni sekmenizde tek satırlık bir metin tutar; böylece önemli olan şey diğer her şeyin altında kaybolmaz. Bunu günün görevi, haftanın hedefi ya da minnettar olduğunuz bir şey için kullanın. Her gün, her hafta veya her ay sıfırlanabilir ya da siz değiştirene kadar kalabilir.",
                 "counterTitle": "Günleri sayın",
                 "counterBody": "Odağınızın bir son tarihi varsa günlerin azaldığını görmek işe yarar. Gün sayacı tam da bunun için. Tersine de sayar: iki hafta önce sigarayı mı bıraktınız? Bu sayıyı yeni sekmenize koyun ve her geçen gün büyümesini izleyin.",
-                "minorLocalizedNumbers": "CPU ve bellek kullanım yüzdeleri ile rüzgar hızı artık dilinizin sayı biçimini kullanıyor: Almancada '12,3 %', Türkçede '%12,3' gibi."
+                "minorLocalizedNumbers": "CPU ve bellek kullanım yüzdeleri ile rüzgar hızı artık dilinizin sayı biçimini kullanıyor: Almancada '12,3 %', Türkçede '%12,3' gibi.",
+                "minorHebrewCroatian": "Anori artık İbranice ve Hırvatça olarak da kullanılabilir.",
+                "minorEmbedMinSize": "'Web sayfası yerleştir' widget'ları artık en küçük boyuta kadar küçültülebilir."
             }
         },
         "motivation-plugin": {

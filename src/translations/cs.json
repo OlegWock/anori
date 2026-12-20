@@ -505,7 +505,9 @@
                 "focusBody": "Fokus drží na vaší nové kartě jeden řádek textu, aby to důležité nezapadlo pod vším ostatním. Použijte ho pro úkol dne, cíl na tento týden nebo jednu věc, za kterou cítíte vděčnost. Může začínat znovu každý den, týden nebo měsíc, nebo zůstat, dokud ho nezměníte.",
                 "counterTitle": "Počítejte dny",
                 "counterBody": "Pokud má váš fokus termín, pomáhá vidět, jak dny ubývají. Právě k tomu slouží Čítač dní. Počítá i opačně: poslední cigareta před dvěma týdny? Dejte si to číslo na novou kartu a sledujte, jak den za dnem roste.",
-                "minorLocalizedNumbers": "Procenta využití CPU a paměti a rychlost větru se nyní řídí formátem čísel vašeho jazyka, například '12,3 %' v němčině nebo '%12,3' v turečtině."
+                "minorLocalizedNumbers": "Procenta využití CPU a paměti a rychlost větru se nyní řídí formátem čísel vašeho jazyka, například '12,3 %' v němčině nebo '%12,3' v turečtině.",
+                "minorHebrewCroatian": "Anori je nyní dostupné v hebrejštině a chorvatštině.",
+                "minorEmbedMinSize": "Widgety 'Vložená webová stránka' lze nyní zmenšit na nejmenší velikost."
             }
         },
         "motivation-plugin": {

@@ -505,7 +505,9 @@
                 "focusBody": "Fokus wyświetla jeden wiersz tekstu na nowej karcie, żeby ważna rzecz nie zginęła wśród wszystkiego innego. Użyj go na zadanie dnia, cel tygodnia lub coś, za co czujesz wdzięczność. Może się odświeżać każdego dnia, tygodnia lub miesiąca albo pozostawać, dopóki go nie zmienisz.",
                 "counterTitle": "Licz dni",
                 "counterBody": "Jeśli Twój fokus ma termin, warto widzieć, jak dni uciekają. Do tego służy Licznik dni. Liczy też w drugą stronę: od dwóch tygodni nie palisz? Umieść tę liczbę na nowej karcie i obserwuj, jak rośnie dzień po dniu.",
-                "minorLocalizedNumbers": "Wartości procentowe użycia procesora i pamięci oraz prędkość wiatru są teraz formatowane zgodnie z ustawieniami językowymi, np. '12,3 %' po niemiecku lub '%12,3' po turecku."
+                "minorLocalizedNumbers": "Wartości procentowe użycia procesora i pamięci oraz prędkość wiatru są teraz formatowane zgodnie z ustawieniami językowymi, np. '12,3 %' po niemiecku lub '%12,3' po turecku.",
+                "minorHebrewCroatian": "Anori ma teraz wersję hebrajską i chorwacką.",
+                "minorEmbedMinSize": "Widżety 'Osadzona strona' można teraz zmniejszyć do najmniejszego rozmiaru."
             }
         },
         "motivation-plugin": {

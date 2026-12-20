@@ -457,7 +457,9 @@
             "focusBody": "Describes the Focus widget: one line of text the user sets, e.g. a task, a weekly goal, or something they're grateful for. It resets daily, weekly, monthly or never. Informal, second person. Established term: '$(motivation-plugin.focus)'.",
             "counterTitle": "Card heading for the Day counter widget. Short and informal.",
             "counterBody": "Describes the Day counter widget, continuing from the Focus card: it counts down to a deadline, or counts days since a past event (example: quitting smoking). Warm, encouraging, informal. Established terms: '$(motivation-plugin.dayCounter)', '$(motivation-plugin.focus)'.",
-            "minorLocalizedNumbers": "Minor change entry: percentages in the CPU and memory widgets and the wind speed in weather widgets now use the locale's number format. Keep the two examples exactly as written ('12,3 %' and '%12,3'), they show German and Turkish formats."
+            "minorLocalizedNumbers": "Minor change entry: percentages in the CPU and memory widgets and the wind speed in weather widgets now use the locale's number format. Keep the two examples exactly as written ('12,3 %' and '%12,3'), they show German and Turkish formats.",
+            "minorHebrewCroatian": "Minor change entry: two new interface languages were added, Hebrew and Croatian. Use the target language's usual names for these two languages.",
+            "minorEmbedMinSize": "Minor change entry: the embed webpage widgets can now be resized down to the smallest widget size (one grid cell). Established term: '$(iframe-plugin.name)'."
         }
     },
     "motivation-plugin": {

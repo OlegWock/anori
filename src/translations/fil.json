@@ -501,7 +501,9 @@
                 "focusBody": "Pinapanatili ng Pokus ang isang linya ng teksto sa inyong bagong tab, para hindi matabunan ng lahat ng iba pa ang mahalagang bagay. Gamitin ito para sa inyong gawain sa araw na ito, isang layunin para sa linggo, o isang bagay na ipinagpapasalamat ninyo. Maaari itong magsimulang muli araw-araw, linggo-linggo, o buwan-buwan, o manatili hanggang palitan ninyo ito.",
                 "counterTitle": "Bilangin ang mga araw",
                 "counterBody": "Kung may deadline ang inyong pokus, nakatutulong na makitang nauubos ang mga araw. Iyan ang silbi ng pambilang ng araw. Bumibilang din ito pasulong: dalawang linggo na kayong tumigil sa paninigarilyo? Ilagay ang numerong iyon sa inyong bagong tab at panoorin itong lumaki araw-araw.",
-                "minorLocalizedNumbers": "Sinusunod na ngayon ng mga porsiyento ng paggamit ng CPU at memory at ng bilis ng hangin ang format ng numero ng inyong wika, gaya ng '12,3 %' sa Aleman o '%12,3' sa Turko."
+                "minorLocalizedNumbers": "Sinusunod na ngayon ng mga porsiyento ng paggamit ng CPU at memory at ng bilis ng hangin ang format ng numero ng inyong wika, gaya ng '12,3 %' sa Aleman o '%12,3' sa Turko.",
+                "minorHebrewCroatian": "Available na ang Anori sa Hebrew at Croatian.",
+                "minorEmbedMinSize": "Puwede nang paliitin ang mga widget na 'Naka-embed na webpage' hanggang sa pinakamaliit na laki."
             }
         },
         "motivation-plugin": {

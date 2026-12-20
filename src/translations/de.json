@@ -501,7 +501,9 @@
                 "focusBody": "Fokus hält eine Textzeile auf deinem neuen Tab, damit das Wichtige nicht unter allem anderen verschwindet. Nutze ihn für deine Aufgabe des Tages, ein Ziel für die Woche oder etwas, wofür du dankbar bist. Er kann sich täglich, wöchentlich oder monatlich zurücksetzen oder so lange bleiben, bis du ihn selbst änderst.",
                 "counterTitle": "Tage zählen",
                 "counterBody": "Wenn dein Fokus eine Deadline hat, hilft es zu sehen, wie die Tage ablaufen. Genau dafür ist der Tageszähler da. Er zählt auch in die andere Richtung: Vor zwei Wochen mit dem Rauchen aufgehört? Stell diese Zahl auf deinen neuen Tab und schau zu, wie sie Tag für Tag wächst.",
-                "minorLocalizedNumbers": "Prozentangaben für CPU- und Arbeitsspeicherauslastung sowie die Windgeschwindigkeit folgen jetzt dem Zahlenformat deiner Sprache, z. B. '12,3 %' auf Deutsch oder '%12,3' auf Türkisch."
+                "minorLocalizedNumbers": "Prozentangaben für CPU- und Arbeitsspeicherauslastung sowie die Windgeschwindigkeit folgen jetzt dem Zahlenformat deiner Sprache, z. B. '12,3 %' auf Deutsch oder '%12,3' auf Türkisch.",
+                "minorHebrewCroatian": "Anori ist jetzt auf Hebräisch und Kroatisch verfügbar.",
+                "minorEmbedMinSize": "Widgets vom Typ 'Webseite einbetten' lassen sich jetzt bis auf die kleinste Größe verkleinern."
             }
         },
         "motivation-plugin": {

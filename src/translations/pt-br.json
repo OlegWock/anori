@@ -503,7 +503,9 @@
                 "focusBody": "O Foco mantém uma linha de texto na sua nova guia, para que o que importa não se perca em meio a tudo o mais. Use para a sua tarefa do dia, uma meta da semana ou algo pelo qual você sente gratidão. Ele pode recomeçar do zero todo dia, toda semana ou todo mês, ou permanecer até você alterá-lo.",
                 "counterTitle": "Conte os dias",
                 "counterBody": "Se o seu foco tem um prazo, ajuda ver os dias acabando. É para isso que serve o contador de dias. Ele também conta no sentido inverso: parou de fumar há duas semanas? Coloque esse número na sua nova guia e veja-o crescer dia após dia.",
-                "minorLocalizedNumbers": "As porcentagens de uso de CPU e memória e a velocidade do vento agora seguem o formato numérico do seu idioma, como '12,3 %' em alemão ou '%12,3' em turco."
+                "minorLocalizedNumbers": "As porcentagens de uso de CPU e memória e a velocidade do vento agora seguem o formato numérico do seu idioma, como '12,3 %' em alemão ou '%12,3' em turco.",
+                "minorHebrewCroatian": "O Anori agora está disponível em hebraico e croata.",
+                "minorEmbedMinSize": "Os widgets 'Incorporar página da web' agora podem ser reduzidos até o menor tamanho."
             }
         },
         "motivation-plugin": {

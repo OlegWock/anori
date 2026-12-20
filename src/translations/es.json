@@ -503,7 +503,9 @@
                 "focusBody": "Enfoque mantiene una línea de texto en tu nueva pestaña, para que lo importante no quede enterrado bajo todo lo demás. Úsalo para tu tarea del día, un objetivo de la semana o algo que agradeces. Puede reiniciarse cada día, semana o mes, o quedarse hasta que lo cambies.",
                 "counterTitle": "Cuenta los días",
                 "counterBody": "Si tu enfoque tiene fecha límite, ayuda ver cómo se acaban los días. Para eso está el contador de días. También cuenta hacia adelante: ¿dejaste de fumar hace dos semanas? Pon ese número en tu nueva pestaña y míralo crecer día tras día.",
-                "minorLocalizedNumbers": "Los porcentajes de uso de CPU y memoria y la velocidad del viento ahora siguen el formato de números de tu idioma, como '12,3 %' en alemán o '%12,3' en turco."
+                "minorLocalizedNumbers": "Los porcentajes de uso de CPU y memoria y la velocidad del viento ahora siguen el formato de números de tu idioma, como '12,3 %' en alemán o '%12,3' en turco.",
+                "minorHebrewCroatian": "Anori ya está disponible en hebreo y croata.",
+                "minorEmbedMinSize": "Los widgets 'Página web incrustada' ahora se pueden reducir hasta el tamaño más pequeño."
             }
         },
         "motivation-plugin": {

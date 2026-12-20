@@ -499,7 +499,9 @@
                 "focusBody": "Fokus menampilkan satu baris teks di tab baru Anda, agar hal penting tidak tenggelam di antara hal lainnya. Gunakan untuk tugas hari ini, target minggu ini, atau satu hal yang Anda syukuri. Teksnya bisa dimulai ulang setiap hari, minggu, atau bulan, atau tetap ada sampai Anda mengubahnya.",
                 "counterTitle": "Hitung hari",
                 "counterBody": "Jika fokus Anda punya tenggat, melihat hari-hari yang tersisa bisa sangat membantu. Untuk itulah ada Penghitung hari. Widget ini juga bisa menghitung ke arah sebaliknya: berhenti merokok dua minggu lalu? Pasang angka itu di tab baru Anda dan lihat angkanya bertambah dari hari ke hari.",
-                "minorLocalizedNumbers": "Persentase penggunaan CPU dan memori serta kecepatan angin kini mengikuti format angka bahasa Anda, seperti '12,3 %' dalam bahasa Jerman atau '%12,3' dalam bahasa Turki."
+                "minorLocalizedNumbers": "Persentase penggunaan CPU dan memori serta kecepatan angin kini mengikuti format angka bahasa Anda, seperti '12,3 %' dalam bahasa Jerman atau '%12,3' dalam bahasa Turki.",
+                "minorHebrewCroatian": "Anori kini tersedia dalam bahasa Ibrani dan Kroasia.",
+                "minorEmbedMinSize": "Widget 'Sematkan halaman web' kini dapat diperkecil hingga ukuran terkecil."
             }
         },
         "motivation-plugin": {
